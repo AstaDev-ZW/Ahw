@@ -5,6 +5,7 @@ services:
     runtime: static
     buildCommand: ""
     staticPublishPath: .
+    autoDeploy: true
     routes:
       - type: rewrite
         source: /*
